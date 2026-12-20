@@ -67,5 +67,5 @@ Completed – First Excel Dashboard Project.
 
 ---
 **Author:** Benson Gift Amarachi  
-**Field:** Data Analysis  
+**Field:** Data Science  
 **Tool:** Microsoft Excel
